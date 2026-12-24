@@ -8,6 +8,6 @@
 
 APP_ID = "io.github.jingyu520626.HustNetworkAuth"
 APP_NAME = "校园网认证"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PROJECT_URL = "https://github.com/JingYu520626/hust-network-auth-linux"
 SERVICE_NAME = "hust-8021x.service"

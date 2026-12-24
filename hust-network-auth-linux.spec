@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           hust-network-auth-linux
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        HUST campus network 802.1X authentication GUI (GTK4/libadwaita)
 License:        MIT
@@ -68,6 +68,11 @@ gtk-update-icon-cache -q -t %{_datadir}/icons/hicolor 2>/dev/null || :
 %{_datadir}/doc/hust-network-auth-linux/hust-8021x.conf.example
 
 %changelog
+* Thu Dec 24 2026 JingYu520626 <JingYu520626@users.noreply.github.com> - 1.0.1-1
+- Redraw application icon: center the museum emblem in the monitor, add a
+  thicker blue ring around the avatar, smooth the monitor stand, and use
+  Sarasa UI for the subtitle
+
 * Thu Dec 24 2026 JingYu520626 <JingYu520626@users.noreply.github.com> - 1.0.0-1
 - Initial release: GUI, command line tool, boot autostart, WLAN switch,
   automatic Ruijie client download and automatic wired/WLAN NIC detection

@@ -51,13 +51,13 @@ sudo dnf install python3 python3-gobject gtk4 libadwaita NetworkManager polkit c
 从 Releases 下载 RPM（当前提供由 Fedora 45 构建的 noarch 包）：
 
 ```bash
-sudo dnf install https://github.com/JingYu520626/hust-network-auth-linux/releases/download/v1.0.0/hust-network-auth-linux-1.0.0-1.fc45.noarch.rpm
+sudo dnf install https://github.com/JingYu520626/hust-network-auth-linux/releases/download/v1.0.1/hust-network-auth-linux-1.0.1-1.fc45.noarch.rpm
 ```
 
 也可以按下面步骤从源码构建：
 
 ```bash
-sudo dnf install ./hust-network-auth-linux-1.0.0-1.fc45.noarch.rpm
+sudo dnf install ./hust-network-auth-linux-1.0.1-1.fc45.noarch.rpm
 ```
 
 ### 从源码
@@ -65,7 +65,7 @@ sudo dnf install ./hust-network-auth-linux-1.0.0-1.fc45.noarch.rpm
 ```bash
 make check
 ./build_rpm.sh
-sudo dnf install ./dist/hust-network-auth-linux-1.0.0-1.fc45.noarch.rpm
+sudo dnf install ./dist/hust-network-auth-linux-1.0.1-1.fc45.noarch.rpm
 ```
 
 也可以直接安装到系统目录：
@@ -81,8 +81,8 @@ sudo make install
 Releases 提供在 Fedora 上交叉构建的 noarch `.deb`：
 
 ```bash
-curl -LO https://github.com/JingYu520626/hust-network-auth-linux/releases/download/v1.0.0/hust-network-auth-linux_1.0.0_all.deb
-sudo apt install ./hust-network-auth-linux_1.0.0_all.deb
+curl -LO https://github.com/JingYu520626/hust-network-auth-linux/releases/download/v1.0.1/hust-network-auth-linux_1.0.1_all.deb
+sudo apt install ./hust-network-auth-linux_1.0.1_all.deb
 ```
 
 下面是从源码自行构建 `.deb` 的步骤（产物不会自动上传）。
@@ -107,7 +107,7 @@ mkdir -p build/deb/pkg/DEBIAN
 
 cat > build/deb/pkg/DEBIAN/control <<'EOF'
 Package: hust-network-auth-linux
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: JingYu520626 <JingYu520626@users.noreply.github.com>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, network-manager, polkitd, pkexec, curl, iproute2, iputils-ping, procps
@@ -131,11 +131,11 @@ EOF
 chmod 0755 build/deb/pkg/DEBIAN/postinst
 
 mkdir -p dist
-dpkg-deb --root-owner-group --build build/deb/pkg dist/hust-network-auth-linux_1.0.0_all.deb
-sudo apt install ./dist/hust-network-auth-linux_1.0.0_all.deb
+dpkg-deb --root-owner-group --build build/deb/pkg dist/hust-network-auth-linux_1.0.1_all.deb
+sudo apt install ./dist/hust-network-auth-linux_1.0.1_all.deb
 ```
 
-`Version` 与输出文件名末尾的 `1.0.0` 要和 `hust-network-auth-linux.spec` 的 `Version` 一致。
+`Version` 与输出文件名末尾的 `1.0.1` 要和 `hust-network-auth-linux.spec` 的 `Version` 一致。
 
 ### Arch Linux（PKGBUILD，自行构建）
 
@@ -149,7 +149,7 @@ cd hust-network-auth-linux-arch
 
 cat > PKGBUILD <<'EOF'
 pkgname=hust-network-auth-linux
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="HUST campus network Ruijie 802.1X authentication GUI (GTK4/libadwaita)"
 arch=('any')

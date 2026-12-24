@@ -33,6 +33,11 @@
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.0.1" date="2026-12-24">
+      <description>
+        <p>重绘应用图标：校史馆图案在屏幕中居中、头像外加粗蓝环、显示器支架曲线优化、副标题改用更纱黑体 UI。</p>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-12-24">
       <description>
         <p>首个版本：图形界面、开机自动认证、关闭有线切 WLAN、自动检测有线 / WLAN 网卡、自动下载锐捷客户端，以及 RPM 打包。</p>
