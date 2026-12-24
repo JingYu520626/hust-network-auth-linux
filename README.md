@@ -76,9 +76,16 @@ sudo make install
 
 安装后从应用菜单启动「校园网认证」，或运行 `hust-network-auth-linux`。
 
-### DEB（Debian / Ubuntu，自行构建）
+### DEB（Debian / Ubuntu）
 
-> Releases 目前暂未提供预编译包，下面是从源码构建 `.deb` 的步骤；产物不会自动上传。
+Releases 提供在 Fedora 上交叉构建的 noarch `.deb`：
+
+```bash
+curl -LO https://github.com/JingYu520626/hust-network-auth-linux/releases/download/v1.0.0/hust-network-auth-linux_1.0.0_all.deb
+sudo apt install ./hust-network-auth-linux_1.0.0_all.deb
+```
+
+下面是从源码自行构建 `.deb` 的步骤（产物不会自动上传）。
 
 本程序使用 `Adw.ToolbarView` 等 API，需要 **GTK 4.10 / libadwaita 1.4 或更新版本**（Ubuntu 24.04、Debian 13 及更新版本）。Debian 12、Ubuntu 22.04 的 libadwaita 太旧，无法运行。
 
