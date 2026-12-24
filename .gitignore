@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.rpm
+*.tar.gz
+dist/
+rpmbuild/
+build/
+*.spec.orig

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=校园网认证
+Name[en]=HUST Network Auth
+Comment=华中科技大学校园网 802.1X 认证
+Comment[en]=HUST campus network 802.1X authentication
+Exec=hust-network-auth-linux
+Icon=io.github.jingyu520626.HustNetworkAuth
+Terminal=false
+Categories=Network;
+Keywords=HUST;campus;network;802.1X;锐捷;校园网;
+StartupNotify=true

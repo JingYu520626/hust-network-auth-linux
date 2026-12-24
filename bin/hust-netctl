@@ -1,0 +1,13 @@
+#!/usr/bin/python3
+"""Command line front end (compatible with the old hust-netctl)."""
+import os
+import sys
+
+_LIB = os.environ.get("HUST_NETWORK_AUTH_LIB", "/usr/lib/hust-network-auth-linux")
+if _LIB not in sys.path:
+    sys.path.insert(0, _LIB)
+
+from hust_network_auth_linux.cli import netctl_main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(netctl_main())

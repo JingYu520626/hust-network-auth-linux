@@ -1,0 +1,19 @@
+# HUST 802.1X 认证配置示例（root:root 600）
+# 实际配置由图形界面或 `hust-netctl -u 学号 -p 密码` 写入 /etc/hust-8021x.conf
+# RJ_USER / RJ_PASS   学号与密码
+# RJ_IFACE / RJ_AUTH / RJ_DHCP   对应 rjsupplicant 的 -n / -a / -d
+# RJ_SERVICE / RJ_SSID / RJ_SAVE 对应 -s / -I / -S
+# RJ_DIR   锐捷客户端目录（其中应有 x64/rjsupplicant）
+# WIRED_IF / WIFI_IF / WIFI_NAME 有线网卡、无线网卡与 WLAN 配置名
+RJ_USER='U202300000'
+RJ_PASS=''
+RJ_IFACE='enp4s0'
+RJ_AUTH='1'
+RJ_DHCP='1'
+RJ_SERVICE='internet'
+RJ_SSID=''
+RJ_SAVE='1'
+RJ_DIR='/usr/lib/hust-network-auth-linux/rjsupplicant'
+WIRED_IF='enp4s0'
+WIFI_IF='wlp5s0'
+WIFI_NAME='HUST_WIRELESS'

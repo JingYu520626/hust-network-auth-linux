@@ -1,0 +1,17 @@
+[Unit]
+Description=HUST 802.1X campus network authentication
+After=local-fs.target NetworkManager.service
+Wants=NetworkManager.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/hust-network-auth-linux --service
+Restart=always
+RestartSec=20
+KillMode=mixed
+TimeoutStopSec=15
+SyslogIdentifier=hust-8021x
+
+[Install]
+WantedBy=multi-user.target

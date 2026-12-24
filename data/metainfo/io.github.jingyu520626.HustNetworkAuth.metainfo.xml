@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jingyu520626.HustNetworkAuth</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>HUST Network Auth</name>
+  <name xml:lang="zh-CN">校园网认证</name>
+  <summary>华中科技大学校园网锐捷 802.1X 认证工具</summary>
+  <summary xml:lang="en">HUST campus network 802.1X authentication tool</summary>
+  <description>
+    <p>
+      使用 GTK4 与 libadwaita 编写的华中科技大学校园网锐捷客户端图形界面。
+      提供学号密码、认证方式、DHCP、认证服务、SSID、客户端目录等配置项，
+      并可直接开机自动认证、一键关闭有线网卡并切换到 WLAN；
+      缺少锐捷客户端时会从学校官方地址自动下载安装。
+    </p>
+    <p xml:lang="en">
+      A GTK4/libadwaita front-end for the HUST campus network Ruijie 802.1X client.
+      It supports credentials and client options, automatic authentication at boot,
+      switching from Ethernet to WLAN, and automatic client download from the
+      university's official mirror.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.jingyu520626.HustNetworkAuth.desktop</launchable>
+  <provides>
+    <binary>hust-network-auth-linux</binary>
+    <binary>hust-netctl</binary>
+  </provides>
+  <url type="homepage">https://github.com/JingYu520626/hust-network-auth-linux</url>
+  <url type="bugtracker">https://github.com/JingYu520626/hust-network-auth-linux/issues</url>
+  <developer id="com.github.jingyu520626">
+    <name>JingYu520626</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-24">
+      <description>
+        <p>首个版本：图形界面、开机自动认证、关闭有线切 WLAN、自动检测有线 / WLAN 网卡、自动下载锐捷客户端，以及 RPM 打包。</p>
+      </description>
+    </release>
+  </releases>
+</component>

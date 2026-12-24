@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <title>HUST Network Auth</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b5f9e"/>
+      <stop offset="1" stop-color="#004d85"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="27" ry="27" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="122.5" height="122.5" rx="26.25" ry="26.25" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <g transform="translate(16.000,44.657) scale(0.143284)" fill="#ffffff">
+    <path d="M0 101.5 L50 79.5 L77 120.5 L48.5 120.5 L40.5 109.5 L24 116.5 L24 270 L0 270 Z"/>
+    <path d="M670 101.5 L620 79.5 L593 120.5 L621.5 120.5 L629.5 109.5 L646 116.5 L646 270 L670 270 Z"/>
+    <path d="M85 97.5 L134.5 69.5 L162 120.5 L134.5 120.5 L124.5 102.5 L109 110.5 L109 270 L85 270 Z"/>
+    <path d="M585 97.5 L535.5 69.5 L508 120.5 L535.5 120.5 L545.5 102.5 L561 110.5 L561 270 L585 270 Z"/>
+    <path d="M172 93.5 L216.5 61 L245 120.5 L218.5 120.5 L207 97.5 L196 105.5 L196 270 L172 270 Z"/>
+    <path d="M498 93.5 L453.5 61 L425 120.5 L451.5 120.5 L463 97.5 L474 105.5 L474 270 L498 270 Z"/>
+    <path d="M271 66 L335 0 L399 66 L399 270 L375 270 L375 74.5 L335 33 L295 74.5 L295 270 L271 270 Z"/>
+  </g>
+</svg>
